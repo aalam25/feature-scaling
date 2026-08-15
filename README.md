@@ -470,42 +470,6 @@ I also continued practicing Logistic Regression, multiple features, train/test s
 
 ---
 
-## Day 9 vs Day 10
-
-In Day 9, the model used multiple features without feature scaling:
-
-```text
-Study Hours
-Attendance
-Assignment Score
-Exam Score
-        ↓
-Logistic Regression
-        ↓
-Pass / Fail
-```
-
-In Day 10, feature scaling was added:
-
-```text
-Study Hours
-Attendance
-Assignment Score
-Exam Score
-        ↓
-StandardScaler
-        ↓
-Scaled Features
-        ↓
-Logistic Regression
-        ↓
-Pass / Fail
-```
-
-This helped me understand how preprocessing can be added to a machine learning workflow.
-
----
-
 ## Model Limitations
 
 This project uses a very small sample dataset containing only 10 students.
